@@ -1,5 +1,13 @@
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://t3b04-mp-kb-info-1.maphoshirts.com/sitemap.xml
+
 Sitemap: https://mapo-song-review.maphoshirts.com/sitemap.xml
 Sitemap: https://mapo-song-review.maphoshirts.com/sitemap-pages.xml
